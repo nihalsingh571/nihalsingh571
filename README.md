@@ -36,6 +36,14 @@ Building secure, real-time web applications and cloud-native systems end-to-end 
       </td>
     </tr>
   </table>
+
+  <br />
+
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nihalsingh571/nihalsingh571/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/nihalsingh571/nihalsingh571/output/github-snake.svg" />
+    <img alt="GitHub contribution snake animation" src="https://raw.githubusercontent.com/nihalsingh571/nihalsingh571/output/github-snake.svg" width="100%" />
+  </picture>
 </div>
 
 ---
